@@ -50,7 +50,7 @@ def enviar(texto: str, hoje: date, qtd: int) -> None:
     if not host or not para:
         raise SystemExit("Configure SMTP_HOST e AVISO_PARA para enviar por e-mail.")
     msg = EmailMessage()
-    msg["Subject"] = f"Pagamentos TI: {qtd} aviso(s) de vencimento – {hoje:%d/%m/%Y}"
+    msg["Subject"] = f"Pagamentos: {qtd} aviso(s) de vencimento – {hoje:%d/%m/%Y}"
     msg["From"] = os.environ.get("AVISO_DE") or os.environ.get("SMTP_USUARIO") or "planner@localhost"
     msg["To"] = ", ".join(para)
     msg.set_content(texto)

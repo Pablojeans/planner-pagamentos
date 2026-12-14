@@ -184,6 +184,6 @@ if __name__ == "__main__":
     ap.add_argument("--versao", action="store_true", help="mostra a versão instalada e sai")
     a = ap.parse_args()
     if a.versao:
-        print(f"Planner de Pagamentos TI versao {VERSAO}")
+        print(f"Planner de Pagamentos versao {VERSAO}")
         raise SystemExit(0)
     app.run(host=a.host, port=a.port, debug=a.debug)
