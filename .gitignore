@@ -1,0 +1,6 @@
+dados/*.db
+__pycache__/
+.venv/
+.backup/
+backup_atualizacao_planner_*/
+planilha.txt
