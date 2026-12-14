@@ -1,4 +1,4 @@
-"""Gera a planilha de controle (CONTROLE_PAGAMENTOS_TI.xlsx) ou acrescenta a aba do ano seguinte.
+"""Gera a planilha de controle (CONTROLE_PAGAMENTOS.xlsx) ou acrescenta a aba do ano seguinte.
 
 Ano novo (em dezembro), com a planilha FECHADA no Excel:
     python exportar_planilha.py --ano 2027 --adicionar
@@ -6,14 +6,14 @@ Ano novo (em dezembro), com a planilha FECHADA no Excel:
        guarda uma cópia da planilha anterior em backup_planilha\\
 
 Gerar uma planilha nova do zero a partir do planner:
-    python exportar_planilha.py --ano 2026 --saida CONTROLE_PAGAMENTOS_TI.xlsx
+    python exportar_planilha.py --ano 2026 --saida CONTROLE_PAGAMENTOS.xlsx
     python exportar_planilha.py --substituir            # gera de novo por cima de um arquivo existente
 
 Atualizar uma planilha criada por versões anteriores (planilha FECHADA): coluna RATEIO nos lançamentos,
 coluna ADIANTAMENTO no cadastro e cores de adiantamento. Notas e valores digitados são mantidos:
     python exportar_planilha.py --atualizar
 
-Sem --saida, usa a planilha do planilha.txt (ou CONTROLE_PAGAMENTOS_TI.xlsx na pasta atual).
+Sem --saida, usa a planilha do planilha.txt (ou CONTROLE_PAGAMENTOS.xlsx na pasta atual).
 """
 import argparse
 from datetime import date

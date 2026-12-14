@@ -1,4 +1,4 @@
-"""Planilha de controle (CONTROLE_PAGAMENTOS_TI.xlsx) <-> planner.
+"""Planilha de controle (CONTROLE_PAGAMENTOS.xlsx) <-> planner.
 
 A planilha é onde a equipe preenche; o planner lê e se atualiza.
 
@@ -38,7 +38,7 @@ from . import db
 # o aviso é irrelevante para a leitura e as listas são recriadas no --adicionar.
 warnings.filterwarnings("ignore", message="Data Validation extension is not supported")
 
-NOME_PADRAO = "CONTROLE_PAGAMENTOS_TI.xlsx"
+NOME_PADRAO = "CONTROLE_PAGAMENTOS.xlsx"
 ABA_FORN = "FORNECEDORES"
 PREFIXO_LANC = "LANÇAMENTOS "
 MESES = ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"]
@@ -258,7 +258,7 @@ def _validacoes_fornecedores(wf, fim):
 def _aba_lancamentos(ws, alinhados, ano):
     """alinhados: um item por linha do cadastro, a partir da linha 2 (fornecedor do banco ou None)."""
     ncol = len(FIXAS) + 24 + 1
-    ws["A1"] = f"LANÇAMENTOS DE NOTAS {ano} – DESPESAS DE TI"
+    ws["A1"] = f"LANÇAMENTOS DE NOTAS {ano} – PAGAMENTOS"
     ws["A1"].font = f_(size=14, bold=True, color=AZUL)
     ws["A2"] = ("Digite só a NOTA e o VALOR de cada mês: o fornecedor vem da aba FORNECEDORES (mesma linha). "
                 "Sem nota no mês: N/A no VALOR. Cores: vermelho = vencido sem nota; amarelo = vence em até 10 dias; verde = lançado.")

@@ -1,4 +1,4 @@
-"""Planner de pagamentos de TI — servidor Flask.
+"""Planner de pagamentos — servidor Flask.
 
 Rodar:  python app.py            (abre em http://localhost:5000)
 Rede:   python app.py --host 0.0.0.0 --port 5000
@@ -177,7 +177,7 @@ def api_avisos():
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description="Planner de pagamentos de TI")
+    ap = argparse.ArgumentParser(description="Planner de pagamentos")
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=5000)
     ap.add_argument("--debug", action="store_true")

@@ -1,7 +1,7 @@
 """Lê a planilha de controle e atualiza o planner (o painel faz isso sozinho quando a planilha é salva).
 
     python sincronizar_planilha.py                      # usa o caminho de planilha.txt
-    python sincronizar_planilha.py C:\\caminho\\CONTROLE_PAGAMENTOS_TI.xlsx
+    python sincronizar_planilha.py C:\\caminho\\CONTROLE_PAGAMENTOS.xlsx
     python sincronizar_planilha.py --conferir           # só mostra o que mudaria, sem gravar
 """
 import argparse

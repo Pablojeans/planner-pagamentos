@@ -2,7 +2,7 @@
 
 [![Testes](https://github.com/Pablojeans/planner-pagamentos/actions/workflows/testes.yml/badge.svg)](https://github.com/Pablojeans/planner-pagamentos/actions/workflows/testes.yml)
 
-Painel web para acompanhar os vencimentos de contratos e despesas recorrentes (feito para despesas de TI), ligado a uma planilha Excel. Ele mostra o que está **aguardando nota** e o que vence em **1, 3, 5, 7 ou 10 dias**, com calendário, gráfico do ano e a tabela de fornecedores mês a mês.
+Painel web para acompanhar os vencimentos de contratos e despesas recorrentes ligado a uma planilha Excel. Ele mostra o que está **aguardando nota** e o que vence em **1, 3, 5, 7 ou 10 dias**, com calendário, gráfico do ano e a tabela de fornecedores mês a mês.
 
 Feito em **Python (Flask) + SQLite**, com o painel em HTML/JS puro (sem framework e sem build). A planilha é lida com **openpyxl**.
 
@@ -43,7 +43,7 @@ python importar_planilha.py --json dados/dados_iniciais.json
 python app.py
 ```
 
-Para testar com a planilha de exemplo, copie `exemplo/CONTROLE_PAGAMENTOS_EXEMPLO.xlsx` para a pasta do projeto com o nome `CONTROLE_PAGAMENTOS_TI.xlsx` (ou crie um `planilha.txt` com o caminho completo da planilha).
+Para testar com a planilha de exemplo, copie `exemplo/CONTROLE_PAGAMENTOS_EXEMPLO.xlsx` para a pasta do projeto com o nome `CONTROLE_PAGAMENTOS.xlsx` (ou crie um `planilha.txt` com o caminho completo da planilha).
 
 **Na rede:** abra pelo `iniciar_rede.bat` (ou `python app.py --host 0.0.0.0`), libere a porta 5000 no firewall e acesse `http://<nome-ou-IP-do-computador>:5000`.
 **Senha:** defina a variável `PLANNER_SENHA` antes de iniciar; o navegador pede usuário (qualquer um) e senha.
@@ -59,7 +59,7 @@ Regras da leitura: a planilha prevalece sobre o painel; o que foi lançado pelo 
 
 ```bash
 python sincronizar_planilha.py --conferir           # mostra o que mudaria, sem gravar
-python exportar_planilha.py --ano 2026 --saida CONTROLE_PAGAMENTOS_TI.xlsx   # gera a planilha a partir do banco
+python exportar_planilha.py --ano 2026 --saida CONTROLE_PAGAMENTOS.xlsx   # gera a planilha a partir do banco
 python exportar_planilha.py --ano 2027 --adicionar  # ano novo: cria a aba LANÇAMENTOS 2027 (planilha fechada)
 python exportar_planilha.py --atualizar             # atualiza planilhas de versões anteriores
 ```
